@@ -30,6 +30,11 @@ jobs:
       - name: Render posts and index
         run: python3 render.py
 
+      # The site now lives on toneeraj.github.io. Each old page sends readers to its new
+      # address once that page exists there; posts/ and render.py stay as they are.
+      - name: Point old pages at the main site
+        run: python3 redirect.py
+
       - name: Fail if the build is empty
         run: test -f build/index.html
 

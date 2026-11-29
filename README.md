@@ -7,7 +7,7 @@ ordinary day. The passage is the fixed part. The writing around it gets
 re-rendered as the practice changes shape, so a piece carries both the date it
 was first sent and the revision shape it currently stands in.
 
-**Read them at [toneeraj.github.io/Inner-excellence-articles](https://toneeraj.github.io/Inner-excellence-articles/).**
+**Read them at [toneeraj.github.io/inner-excellence](https://toneeraj.github.io/inner-excellence/).** New posts pushed here show up there within the hour; the old addresses send readers to the new pages.
 
 ## Index
 
