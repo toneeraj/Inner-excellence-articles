@@ -7,7 +7,7 @@ ordinary day. The passage is the fixed part. The writing around it gets
 re-rendered as the practice changes shape, so a piece carries both the date it
 was first sent and the revision shape it currently stands in.
 
-**These essays are no longer published on their own.** Since 2026-12-11 they are raw material: Neeraj reads them, combines one or two into a short illustrated guide, practices it, and only then publishes the guide at [toneeraj.com/inner-excellence](https://toneeraj.com/inner-excellence/), with its full essay behind it. Old essay addresses redirect there. Pushing a post here no longer puts it on the site.
+**These essays are no longer published on their own.** Since 2026-12-11 they are raw material: Neeraj reads them, combines one or two into a short illustrated guide, practices it, and only then publishes the guide at [toneeraj.com/working-well](https://toneeraj.com/working-well/), with its full essay behind it. Old essay addresses redirect there. Pushing a post here no longer puts it on the site.
 
 ## Index
 

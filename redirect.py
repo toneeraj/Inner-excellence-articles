@@ -4,7 +4,7 @@ Runs in the Pages workflow after render.py. render.py, posts/ and how a
 new post is added are unchanged: this only rewrites the HTML in build/.
 
 Since 2026-12-11 the daily essays are raw material, not published pages.
-toneeraj.com/inner-excellence/ shows illustrated guides instead, each built
+toneeraj.com/working-well/ shows illustrated guides instead, each built
 from one or two essays that Neeraj has read and practiced. So no page here
 shows an essay any more: each one is replaced by a small page that sends the
 reader to the section, or to the guide that replaced that essay. The essays
@@ -15,14 +15,14 @@ import pathlib
 import re
 
 SITE = "https://toneeraj.com"
-SECTION = "/inner-excellence/"
+SECTION = "/working-well/?type=Guide"
 BUILD = pathlib.Path(__file__).parent / "build"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}-")
 
 # Essays folded into a guide send readers to that guide instead of the section page.
 GUIDES = {
-    "movement-let-us-tell-ourselves-something-we-can-do": "/inner-excellence/do-your-part-then-let-go/",
-    "p4-let-us-not-add-the-receipt": "/inner-excellence/do-your-part-then-let-go/",
+    "movement-let-us-tell-ourselves-something-we-can-do": "/working-well/do-your-part-then-let-go/",
+    "p4-let-us-not-add-the-receipt": "/working-well/do-your-part-then-let-go/",
 }
 
 STUB = """<!doctype html>
