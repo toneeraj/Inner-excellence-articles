@@ -56,3 +56,28 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Starts toneeraj.com's own "Publish site" build, which clones this repo fresh.
+  # Needs the SITE_DISPATCH_TOKEN secret: a fine-grained token with Actions: write
+  # on toneeraj.github.io only. Without the secret the job warns and skips.
+  rebuild-main-site:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Start the main site's Publish site build
+        env:
+          TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::warning::SITE_DISPATCH_TOKEN is not set, so toneeraj.com was not rebuilt. The hourly schedule will catch up."
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/toneeraj/toneeraj.github.io/actions/workflows/pages.yml/dispatches \
+            -d '{"ref":"master"}'
+          echo "Asked toneeraj.github.io to run Publish site on master."
