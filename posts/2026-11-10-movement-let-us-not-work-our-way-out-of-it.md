@@ -1,34 +1,46 @@
 ---
-title: Let us not work our way out of it
+title: Stop Trying to Work Your Way Out of a Bad Mood
 pillar: The movement — effort to look, no effort in the seeing
 originally_sent: 2026-11-10
-standfirst: Murdoch's mood vanishes the moment the kestrel appears, with no stretch of working her way out, so the aim is to look at something outside us while the mood is still on.
+re_rendered: 2026-12-11
+updated: 2026-12-11
+standfirst: A kestrel ended Iris Murdoch's bad mood in a moment, with no working her way out, so the aim is to look at something outside ourselves while the mood is still on.
 sources:
   - Iris Murdoch, The Sovereignty of Good, 1970
 ---
 
-Iris Murdoch is at her window in a bad mood when a kestrel goes past, and the mood goes with it. The going takes no time at all. There is no stretch in her account where she is halfway out.
+The philosopher Iris Murdoch once described looking out of her window in a bad mood when a kestrel (a small falcon) appeared, and the mood went with it. It went in no time at all. There's no stretch in her account where she's halfway out. Most of us try to work our way out of a bad mood, and hers ended with no working at all.
 
 > "I am looking out of my window in an anxious and resentful state of mind, oblivious of my surroundings, brooding perhaps on some damage done to my prestige. Then suddenly I observe a hovering kestrel. In a moment everything is altered. The brooding self with its hurt vanity has disappeared. There is nothing now but kestrel."
 >
-> — Iris Murdoch, The Sovereignty of Good (1970)
+> — Iris Murdoch, The Sovereignty of Good
 
-Everything in that happens at once. In a moment, and then it is gone, so there is no middle to it and no point at which the brooding is three-quarters finished. The only thing in the passage that takes any time is looking out of the window, and she was doing that before the kestrel came.
+She means she was so wrapped up in a blow to her pride that she wasn't noticing anything around her. Then the bird, and it all changes at once. In a moment the mood is there, and then it's gone. There's no middle to it, and no point where the brooding is three-quarters done. The only thing in the passage that takes any time is looking out of the window, and she was already doing that before the kestrel came.
 
-Handling it is what we do instead, and it works often enough that we keep doing it. Talk yourself down, breathe, walk it off. What that costs is the interval. Working on a mood takes a few minutes, and those minutes are spent in the company of the thing being worked on, which supplies the subject and also supplies the one doing the work. The whole stretch is you and it, and nothing else gets in.
+## Why working on a mood keeps you in it
 
-Arguing it down to its real size is the next thing we reach for, and it is honest work. Some injuries are small and look large from the inside. What it costs is that you have to hold the injury up in order to measure it. The measuring needs the thing in full view for as long as it takes, and it can come back the other way: that was large, and here is why. Then you have what you started with, with a case attached to it.
+What we usually do instead is handle the mood, and it works often enough that we keep doing it. We talk ourselves down, we breathe, we walk it off. The cost is the time it takes.
 
-Giving the window to the kestrel costs something too, and it is worth being plain about it. Nothing in that move is addressed to the mood. It is not aimed at the brooding, which is why it can work and also why there is no relief to steer by while you are doing it. And the kestrel is not yours to produce. What you have is a window. Most of what is out of a window is a street, and some days you give it your whole attention and the mood is exactly where it was.
+Working on a mood takes a few minutes, and you spend those minutes in the mood's company. The mood is what you're working on. It's also the one doing the work, because the person trying to calm down is the same upset person. For the whole stretch it's just you and the mood, and nothing else gets in.
 
-So what are we aiming at. We want to be able to look at something that is not us while the mood is still on, rather than once we have dealt with it.
+The next thing we reach for is arguing the mood down to its real size. That's honest work, because some injuries are small and only look large from the inside. The cost here is that you have to hold the hurt up to measure it. You have to keep it in full view for as long as the measuring takes.
 
-*Let us see where this shows up in an ordinary day. Three places.*
+And the measuring can come back the other way: that was large, and here's why. Then you're left with what you started with, the same hurt, plus a case for why it really was that big.
 
-- You come in from a conversation that went badly and put the kettle on, and the handling starts before the water is hot.
-- Someone in the car says look at that, and you are in the middle of something.
-- You are walking somewhere with a grievance running, and there is a dog on the path in front of you.
+## What looking costs
 
-One thing to watch in all three: where the attention is in the second something outside offers itself. Is it on the thing out there, or still on the handling.
+Giving the window your attention has a cost too, and it's worth being plain about it. Nothing in that move is aimed at the mood or the brooding. That's why it can work. It's also why you get no feeling of relief to steer by while you're doing it, so you can't tell along the way whether it's helping.
 
-You are not deciding anything in that second, and you are not trying to make the mood go. Watch where the attention is, and leave it as it is.
+And the kestrel isn't yours to produce. All you have is a window, and most of what's out of a window is a street. Some days you give the street your whole attention and the mood is exactly where it was.
+
+So the aim is to be able to look at something that isn't us while the mood is still on, before we've dealt with it.
+
+## Three moments when something outside offers itself
+
+- **Putting the kettle on after a conversation that went badly.** Before the water's hot you've started handling the mood, looking for a way to talk yourself down. You spend those minutes with the mood, and nothing else in the kitchen gets in.
+- **Someone in the car says "look at that."** You're in the middle of working something through, looking for the end of it, and you don't look at what they're pointing at.
+- **Walking somewhere with a grievance running.** You're building the case for it as you go, and you don't see the dog on the path in front of you.
+
+In all three, watch one thing: where your attention is in the second something outside offers itself. Is it on the thing out there, or still on the handling?
+
+There's nothing to decide in that second, and you aren't trying to make the mood go. Just notice where your attention is, and leave it as it is.

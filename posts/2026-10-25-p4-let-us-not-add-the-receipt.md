@@ -1,36 +1,44 @@
 ---
-title: Let us not add the receipt
+title: Stop Mentioning What It Cost You
 pillar: P4 — Choose What You Worship
 originally_sent: 2026-10-25
-standfirst: Marcus says a thing that is really what it is needs nothing added, so the line about what it cost is a receipt, not part of the thing.
+re_rendered: 2026-12-11
+updated: 2026-12-11
+standfirst: Marcus Aurelius says a thing that is really what it is needs nothing added. The line about what it cost is a receipt, and so is a silence meant to be noticed.
 sources:
   - Marcus Aurelius, Meditations, Book IV.20, translated by George Long.
 ---
 
-There is a small piece we put on top of a thing after it is finished. The line about how long it took. The mention of what it cost to get hold of. Marcus Aurelius has a short list of things that take no such piece, and the list is the argument. Let's read it.
+The Roman emperor Marcus Aurelius, in his private notebook the Meditations, made a short list of things that need nothing added to them. We add something anyway. When we finish a thing, we put a small piece on top: the line about how long it took, or the mention of what it cost to get hold of. His list is the whole argument, and it sets the thing itself against the receipt we attach to it.
 
 > That which is really beautiful has no need of anything; not more than law, not more than truth, not more than benevolence or modesty. Which of these things is beautiful because it is praised, or spoiled by being blamed? Is such a thing as an emerald made worse than it was, if it is not praised? or gold, ivory, purple, a lyre, a little knife, a flower, a shrub?
 >
-> — Marcus Aurelius, Meditations, Book IV.20, translated by George Long
+> — Marcus Aurelius, Meditations, translated by George Long
 
-Marcus's claim is about need. A thing that is really what it is requires nothing further in order to be that. Nothing is missing from it that somebody else, or you a moment later, could go and fetch.
+Benevolence is an old word for kindness, a lyre is a small harp, and purple means purple-dyed cloth. Marcus's claim is about need. A thing that's really what it is needs nothing further to be that. Nothing is missing from it that somebody else, or you a moment later, could go and fetch.
 
-The four items are how he expects us to check. Law, truth, benevolence, modesty — take any one of them and look for the part that has to arrive from outside. A law is not more binding for being quoted back to you. Something true is not more true for being believed by the room. Two of the four are things we do rather than things that sit there, and he files them with the emerald anyway.
+## Ask what has to come from outside
 
-If a finished thing needs the extra piece, then nothing we do is over when we stop doing it. There is a second half, and the second half is made out of other people — their attention, their timing, whether they were in the room at all. The thing gets carried around until somebody takes delivery of it.
+The four things in his first line are how he expects us to check: law, truth, kindness, modesty. Take any one of them and look for the part that has to arrive from outside. A law isn't more binding because someone quotes it back to you. Something true isn't more true because the room believes it.
 
-Stripping the piece off on purpose is a different addition. Saying nothing, in a way that can be noticed as saying nothing, is the same transaction by a longer road, and it has to be kept up.
+Two of the four, kindness and modesty, are things we do rather than things that sit there. He puts them next to the emerald anyway. So something we do can be as complete as a stone, with nothing added.
 
-Letting the thing need nothing costs the record. A good deal of what we do gets read at less than its weight. People take the short version, the short version is sometimes smaller than the thing was, and there is no way to correct it that is not the extra piece.
+## A receipt, spoken or silent, keeps the thing unfinished
 
-So what are we aiming at. We want the thing to need nothing added.
+If a finished thing needs the extra piece, then nothing we do is over when we stop doing it. It has a second half, and other people supply it. That half depends on their attention, their timing, and whether they were even in the room. So we carry the thing around until somebody notices it and acknowledges it.
 
-*Let us see where this shows up in an ordinary day. Three places.*
+Leaving the piece off on purpose just adds something different. Say you stay quiet about how far out of your way the drive was, and you stay quiet in a way they're meant to notice. That silence is the same exchange as saying it out loud. It just takes a longer road. And you have to keep it up, by going on not saying it.
 
-- You fix something at home that has been broken for weeks, and when you say it is done you also say how long it took.
-- You give someone a lift, and somewhere in the drive the fact that it was out of your way arrives in the conversation.
-- You bring food to someone's table and mention what was hard to find.
+## Letting it stand alone has a real cost
 
-In all three, watch the extra piece as it arrives. One question, two answers. Is this part of the thing, or is it the receipt for the thing.
+Letting the thing need nothing costs you the record of what it took. A good deal of what we do gets taken as lighter than it really was. People take the short version, and sometimes the short version is smaller than the thing was. The only way to correct that is the extra piece itself.
 
-You are not deciding anything in that second, and you are not trying to hold the extra piece back. Watch which of the two it was, and leave it as it is.
+Even so, the aim is for the thing to need nothing added.
+
+## Where the receipt slips in
+
+- **Fixing something at home.** It's been broken for weeks, and when you say it's done you also say how long it took. You're telling them it's fixed, and you don't notice the line about the time riding along with it.
+- **Giving someone a lift.** Somewhere in the drive, the fact that it was out of your way comes up in the conversation. You're getting them where they need to go, and you don't notice the detour slipping into the conversation.
+- **Bringing food to someone's table.** You set it down and mention what was hard to find. You're sharing the meal, and you don't notice the hard-to-find part arriving on the plate with it.
+
+In all three, watch the extra piece as it arrives, whether you say it or pointedly don't. Ask one question with two possible answers: is this part of the thing, or is it the receipt for the thing? You don't need to decide anything when it comes up, and you aren't trying to hold the piece back. See which of the two it was, and leave it as it is.

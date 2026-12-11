@@ -15,11 +15,11 @@ was first sent and the revision shape it currently stands in.
 | Pillar | Title | Sent | Shape |
 |---|---|---|---|
 | The movement — effort to look, no effort in the seeing | [Stop Checking Whether You're Really Paying Attention](posts/2026-12-10-movement-let-us-not-check-on-the-seeing.md) | 2026-12-10 |  |
-| P2 — This Is Water | [Let us not trust an empty search](posts/2026-11-27-p2-let-us-not-trust-an-empty-search.md) | 2026-11-27 |  |
-| The movement — effort to look, no effort in the seeing | [Let us not put the effort in the looking](posts/2026-11-25-movement-let-us-not-put-the-effort-in-the-looking.md) | 2026-11-25 |  |
-| The movement — effort to look, no effort in the seeing | [Let us leave it at no](posts/2026-11-20-movement-let-us-leave-it-at-no.md) | 2026-11-20 |  |
+| P2 — This Is Water | [Don't Trust an Empty Search](posts/2026-11-27-p2-let-us-not-trust-an-empty-search.md) | 2026-11-27 |  |
+| The movement — effort to look, no effort in the seeing | [Stop Looking Harder at the Same Thing](posts/2026-11-25-movement-let-us-not-put-the-effort-in-the-looking.md) | 2026-11-25 |  |
+| The movement — effort to look, no effort in the seeing | [Leave It at No When You Describe Yourself](posts/2026-11-20-movement-let-us-leave-it-at-no.md) | 2026-11-20 |  |
 | The movement — effort to look, no effort in the seeing | [Let us not do the digesting](posts/2026-11-15-movement-let-us-not-do-the-digesting.md) | 2026-11-15 |  |
-| The movement — effort to look, no effort in the seeing | [Let us not work our way out of it](posts/2026-11-10-movement-let-us-not-work-our-way-out-of-it.md) | 2026-11-10 |  |
+| The movement — effort to look, no effort in the seeing | [Stop Trying to Work Your Way Out of a Bad Mood](posts/2026-11-10-movement-let-us-not-work-our-way-out-of-it.md) | 2026-11-10 |  |
 | P3 — Attention Is a Moral Act | [Let us not give ourselves a reason](posts/2026-11-08-p3-let-us-not-give-ourselves-a-reason.md) | 2026-11-08 |  |
 | P2 — This Is Water | [Let us not put the answer in the question](posts/2026-11-07-p2-let-us-not-put-the-answer-in-the-question.md) | 2026-11-07 |  |
 | P1 — The Default Setting | [Let us not let it spoil the thing](posts/2026-11-06-p1-let-us-not-let-it-spoil-the-thing.md) | 2026-11-06 |  |
@@ -31,7 +31,7 @@ was first sent and the revision shape it currently stands in.
 | P3 — Attention Is a Moral Act | [Let us not say what we got out of it](posts/2026-10-29-p3-let-us-not-say-what-we-got-out-of-it.md) | 2026-10-29 |  |
 | P1 — The Default Setting | [Let us notice when the word changes](posts/2026-10-27-p1-let-us-notice-when-the-word-changes.md) | 2026-10-27 |  |
 | The movement — effort to look, no effort in the seeing | [Let us look at this one, not at this kind](posts/2026-10-26-movement-let-us-look-at-this-one-not-at-this-kind.md) | 2026-10-26 |  |
-| P4 — Choose What You Worship | [Let us not add the receipt](posts/2026-10-25-p4-let-us-not-add-the-receipt.md) | 2026-10-25 |  |
+| P4 — Choose What You Worship | [Stop Mentioning What It Cost You](posts/2026-10-25-p4-let-us-not-add-the-receipt.md) | 2026-10-25 |  |
 | The movement — effort to look, no effort in the seeing | [Let us not be the one who stopped it](posts/2026-10-21-movement-let-us-not-be-the-one-who-stopped-it.md) | 2026-10-21 |  |
 | P4 — Choose What You Worship | [Let us be the same after good news](posts/2026-10-20-p4-let-us-be-the-same-after-good-news.md) | 2026-10-20 |  |
 | P3 — Attention Is a Moral Act | [Let us not need to see what it did](posts/2026-10-19-p3-let-us-not-need-to-see-what-it-did.md) | 2026-10-19 |  |
