@@ -7,7 +7,7 @@ ordinary day. The passage is the fixed part. The writing around it gets
 re-rendered as the practice changes shape, so a piece carries both the date it
 was first sent and the revision shape it currently stands in.
 
-**Read them at [toneeraj.github.io/inner-excellence](https://toneeraj.github.io/inner-excellence/).** New posts pushed here show up there within the hour; the old addresses send readers to the new pages.
+**These essays are no longer published on their own.** Since 2026-12-11 they are raw material: Neeraj reads them, combines one or two into a short illustrated guide, practices it, and only then publishes the guide at [toneeraj.com/inner-excellence](https://toneeraj.com/inner-excellence/), with its full essay behind it. Old essay addresses redirect there. Pushing a post here no longer puts it on the site.
 
 ## Index
 

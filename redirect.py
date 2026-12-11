@@ -1,46 +1,55 @@
-"""Send readers of this old site to the same page on toneeraj.github.io.
+"""Turn every page of this old site into a short redirect to toneeraj.com.
 
 Runs in the Pages workflow after render.py. render.py, posts/ and how a
-new post is added are unchanged: this only edits the HTML in build/.
+new post is added are unchanged: this only rewrites the HTML in build/.
 
-Each page in build/ gets a small script in its <head>. The script checks
-that the matching page exists on the main site, then replaces the address
-with it. If that page is not there yet (the main site rebuilds every hour),
-the old page simply shows as before, so no link ever lands on a 404.
+Since 2026-12-11 the daily essays are raw material, not published pages.
+toneeraj.com/inner-excellence/ shows illustrated guides instead, each built
+from one or two essays that Neeraj has read and practiced. So no page here
+shows an essay any more: each one is replaced by a small page that sends the
+reader to the section, or to the guide that replaced that essay. The essays
+themselves stay in posts/.
 """
+import html
 import pathlib
 import re
 
-NEW_BASE = "/inner-excellence/"  # the section's address on the main site
+SITE = "https://toneeraj.com"
+SECTION = "/inner-excellence/"
 BUILD = pathlib.Path(__file__).parent / "build"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}-")
-SECTION_PAGES = {"index", "about"}  # pages that map to the section index
 
-SNIPPET = """<link rel="canonical" href="https://toneeraj.github.io{new}">
-<script>(function(){{var n="{new}",d=document.documentElement;d.style.visibility="hidden";
-var show=function(){{d.style.visibility=""}};setTimeout(show,2500);
-fetch(n,{{method:"HEAD"}}).then(function(r){{if(r.ok){{location.replace(n+location.search+location.hash)}}else{{show()}}}},show)}})();</script>
+# Essays folded into a guide send readers to that guide instead of the section page.
+GUIDES = {
+    "movement-let-us-tell-ourselves-something-we-can-do": "/inner-excellence/do-your-part-then-let-go/",
+    "p4-let-us-not-add-the-receipt": "/inner-excellence/do-your-part-then-let-go/",
+}
+
+STUB = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Moved to toneeraj.com</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0;url={url}">
+<script>location.replace({js});</script>
+</head><body><p>This page has moved to <a href="{url}">{url}</a>.</p></body></html>
 """
 
 
 def new_address(stem):
-    if stem in SECTION_PAGES:
-        return NEW_BASE
-    return NEW_BASE + DATE.sub("", stem) + "/"
+    return SITE + GUIDES.get(DATE.sub("", stem), SECTION)
 
 
 def main():
     pages = sorted(BUILD.glob("*.html"))
     for page in pages:
-        html = page.read_text(encoding="utf-8")
-        if 'rel="canonical"' in html:
-            continue
-        snippet = SNIPPET.format(new=new_address(page.stem))
-        html, count = re.subn(r"<head[^>]*>", lambda m: m.group(0) + "\n" + snippet, html, count=1)
-        if not count:
-            raise SystemExit(f"{page.name}: no <head> to add the redirect to")
-        page.write_text(html, encoding="utf-8")
-    print(f"{len(pages)} page(s) now point at the main site under {NEW_BASE}")
+        url = new_address(page.stem)
+        page.write_text(STUB.format(url=html.escape(url), js='"' + url + '"'), encoding="utf-8")
+    # Styles, scripts and images are not needed by the redirect pages.
+    for extra in BUILD.iterdir():
+        if extra.is_file() and extra.suffix != ".html":
+            extra.unlink()
+    print(f"{len(pages)} page(s) now redirect to {SITE}{SECTION}")
 
 
 if __name__ == "__main__":
