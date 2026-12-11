@@ -18,12 +18,12 @@ was first sent and the revision shape it currently stands in.
 | P2 — This Is Water | [Don't Trust an Empty Search](posts/2026-11-27-p2-let-us-not-trust-an-empty-search.md) | 2026-11-27 |  |
 | The movement — effort to look, no effort in the seeing | [Stop Looking Harder at the Same Thing](posts/2026-11-25-movement-let-us-not-put-the-effort-in-the-looking.md) | 2026-11-25 |  |
 | The movement — effort to look, no effort in the seeing | [Leave It at No When You Describe Yourself](posts/2026-11-20-movement-let-us-leave-it-at-no.md) | 2026-11-20 |  |
-| The movement — effort to look, no effort in the seeing | [Let us not do the digesting](posts/2026-11-15-movement-let-us-not-do-the-digesting.md) | 2026-11-15 |  |
+| The movement — effort to look, no effort in the seeing | [Stop Trying to Digest a Good Idea on Purpose](posts/2026-11-15-movement-let-us-not-do-the-digesting.md) | 2026-11-15 |  |
 | The movement — effort to look, no effort in the seeing | [Stop Trying to Work Your Way Out of a Bad Mood](posts/2026-11-10-movement-let-us-not-work-our-way-out-of-it.md) | 2026-11-10 |  |
-| P3 — Attention Is a Moral Act | [Let us not give ourselves a reason](posts/2026-11-08-p3-let-us-not-give-ourselves-a-reason.md) | 2026-11-08 |  |
+| P3 — Attention Is a Moral Act | [Stop Explaining Why You're the One Doing the Dull Job](posts/2026-11-08-p3-let-us-not-give-ourselves-a-reason.md) | 2026-11-08 |  |
 | P2 — This Is Water | [Let us not put the answer in the question](posts/2026-11-07-p2-let-us-not-put-the-answer-in-the-question.md) | 2026-11-07 |  |
-| P1 — The Default Setting | [Let us not let it spoil the thing](posts/2026-11-06-p1-let-us-not-let-it-spoil-the-thing.md) | 2026-11-06 |  |
-| The movement — effort to look, no effort in the seeing | [Let us tell ourselves something we can do](posts/2026-11-05-movement-let-us-tell-ourselves-something-we-can-do.md) | 2026-11-05 |  |
+| P1 — The Default Setting | [Don't Let Criticism Change the Thing You Made](posts/2026-11-06-p1-let-us-not-let-it-spoil-the-thing.md) | 2026-11-06 |  |
+| The movement — effort to look, no effort in the seeing | [Give Yourself Instructions You Can Actually Carry Out](posts/2026-11-05-movement-let-us-tell-ourselves-something-we-can-do.md) | 2026-11-05 |  |
 | P4 — Choose What You Worship | [Let us choose which, not how much](posts/2026-11-04-p4-let-us-choose-which-not-how-much.md) | 2026-11-04 |  |
 | P2 — This Is Water | [Let us not take it as news](posts/2026-11-02-p2-let-us-not-take-it-as-news.md) | 2026-11-02 |  |
 | P1 — The Default Setting | [Let us keep our own out of it](posts/2026-11-01-p1-let-us-keep-our-own-out-of-it.md) | 2026-11-01 |  |
